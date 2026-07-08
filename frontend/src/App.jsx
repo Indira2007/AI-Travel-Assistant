@@ -31,7 +31,7 @@ import {
   WalletCards,
 } from 'lucide-react';
 
-const API_BASE = 'http://localhost:8000';
+const API_BASE = import.meta.env.VITE_API_BASE || 'http://localhost:8000';
 
 const TRAVEL_THEMES = ['Adventure', 'Relaxing', 'Cultural', 'Foodie', 'Romantic'];
 const INTERESTS_OPTIONS = [
